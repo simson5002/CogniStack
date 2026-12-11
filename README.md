@@ -105,9 +105,6 @@
 - **Card-Based Layout**: Clean information hierarchy
 - **Interactive Elements**: Hover effects and smooth transitions
 
-## 🤝 Contributing
-
-We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details.
 
 ### **Development Workflow**
 1. Fork the repository
