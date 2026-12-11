@@ -129,13 +129,6 @@ We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.
 - **Jungian Psychology** for cognitive function theory
 - **Open Source Community** for amazing tools and libraries
 
-## 📞 Support
-
-- **Documentation**: [Wiki](https://github.com/yourusername/CogniStack/wiki)
-- **Issues**: [GitHub Issues](https://github.com/yourusername/CogniStack/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/CogniStack/discussions)
-- **Email**: support@cognistack.com
-
 ---
 
 **Made with ❤️ by the CogniStack Team**
